@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SkillUpPlus 2030+</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+
+      body::before {
+        content: '';
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 395px;
+        height: 832px;
+        background: #000;
+        border-radius: 50px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        z-index: 1;
+      }
+
+      body::after {
+        content: '';
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, calc(-50% + 0px));
+        width: 160px;
+        height: 30px;
+        background: #000;
+        border-radius: 0 0 20px 20px;
+        z-index: 9999;
+      }
+
+      #root {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 375px !important;
+        height: 812px !important;
+        background: #fff;
+        border-radius: 42px;
+        overflow: hidden;
+        box-shadow: inset 0 0 0 10px #000;
+        z-index: 2;
+      }
+
+      #root > div {
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 375px !important;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          background: #fff;
+        }
+        
+        body::before,
+        body::after {
+          display: none;
+        }
+
+        #root {
+          position: relative;
+          transform: none;
+          top: 0;
+          left: 0;
+          width: 100vw !important;
+          height: 100vh !important;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        #root > div {
+          max-width: 100vw !important;
+        }
+      }
+    </style>
+  </body>
+</html>

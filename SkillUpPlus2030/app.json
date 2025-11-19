@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "SkillUpPlus2030",
+    "slug": "skillupplus2030",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fiap.skillupplus2030"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF1493"
+      },
+      "package": "com.fiap.skillupplus2030",
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "template": "./web/index.html"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "skillupplus2030-fiap"
+      }
+    }
+  }
+}
